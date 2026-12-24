@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "solarTerm": "冬至",
-  "poeticLine": "北風翻過一面，日頭就住進琥珀裡",
-  "title": "曬場琥珀",
-  "keyword": "烏魚子",
-  "concept": "冬至前後，烏魚隨冷水南下，西南沿海的曬場排開一片片烏魚子。卵囊天生成對，頂端相連，棉線在那裡紮緊，兩片才各自垂開。設計取的就是這個結：腰前一點收住，兩片琥珀色長瓣繞過左右胯側，到後腰再相會；瓣緣一路圓下去，最低處落在小腿兩側。上身是抹過鹽的白，安靜，只讓袖子鼓起一點風。站定時，前後各開一道尖長的縫，露出銀灰窄裙；一轉身，兩瓣輪流盪開，像木板上的烏魚子，剛被翻過一面。",
+  "poeticLine": "天未亮透，長喙先把水面掃成粉色",
+  "title": "琵鷺掃曉",
+  "keyword": "黑面琵鷺",
+  "concept": "冬至前後，黑面琵鷺在台南的淺塭過冬。尋食時長喙半張，探進水裡左右橫掃，走一步，掃一弧，碰到魚才合上。衣服取的是這個動作：一道墨黑窄帶繞過頸後，沿領口兩側落下，在腰上合成一條，過了腰便鬆開，垂到膝下，末端攤成扁圓的匙形。裙上兩道弧褶，是匙尖擺盪時會走過的路，最低點都在正中。白袖上寬下窄，抬手像剛要展翅。站著時黑帶靜靜垂直，一邁步，它就在曉色裡左右掃水。",
   "palette": [
-    {"name": "烏金琥珀", "hex": "#B65A1E"},
-    {"name": "鹽霜白", "hex": "#EFE8DB"},
-    {"name": "魚背銀灰", "hex": "#8B949A"}
+    {"name": "冬羽白", "hex": "#F1ECE2"},
+    {"name": "長喙墨", "hex": "#25262A"},
+    {"name": "曉塭灰粉", "hex": "#BE9092"}
   ],
-  "silhouette": "上衣加裙，兩件式。上衣鹽霜白，淺船形領，合身，下襬收進裙腰；七分燈籠袖從肩頭微蓬，到前臂中段收進窄袖口。裙子腰線在自然腰，窄腰頭鹽霜白；底層是魚背銀灰窄長裙，垂到腳踝上方；外層是兩片烏金琥珀長瓣，微挺，左右各一，從前腰中央繞過胯側接到後腰中央，胯部留出弧形鬆份，最低處在小腿中段。腳上是銀灰素面低跟淺口鞋。",
+  "silhouette": "一件式長袖洋裝，腰線在自然腰。上身冬羽白，深V領，領尖收在腰線上方約三指；蝙蝠袖從肩到肘寬鬆，肘下收窄貼到手腕，腰身合體。裙子曉塭灰粉，斜裁，腰臀服貼，往下漸漸放開，下襬落在小腿中段，正中略低、兩側略高。黑帶由領口垂到膝下。腳上是墨黑素面平底短靴，靴口在裙襬之下。",
   "construction": [
-    "兩片長瓣只在前腰與後腰的中央相碰，往下各自彎開，前後都留出一道倒V形開口，銀灰窄裙從中間露出來。",
-    "前腰中央一條鹽霜白細繩打成單結，兩端等長，垂約一掌；結正好壓在兩瓣相接的那一點，全身只有這一個結。",
-    "每片長瓣的正側面有一道弧形接縫，從腰頭彎到圓襬，把胯側撐出飽滿的弧；上衣的開口藏在背後，後中五顆同色小包釦。"
+    "墨黑窄帶約兩指寬，沿V領兩側平貼，在領尖合成一條；到腰線為止都縫住，腰線以下完全鬆開，末端放寬成扁圓匙形，停在膝下。",
+    "裙子下段有兩道同心弧形細褶，前後各自從側縫彎到側縫，最低點在正中；上面那道剛好在匙形末端下方，下襬也順著同一個弧度。",
+    "蝙蝠袖與上身連成一片，沒有袖襱線，腋下的鬆份垂成柔軟的弧；正面沒有釦子，開口是後中隱形拉鍊，頸後以一顆墨黑小包釦收住。"
   ],
-  "exercise": "用描圖紙剪兩片等長的圓底長瓣，塗上琥珀色，頂端以棉線紮在一起，掛到窗邊看透光。再剪三種瓣緣弧度，比較中央開口的寬窄，選出垂下來最飽滿的一種，描下輪廓，30分鐘內完成。",
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman stands facing the viewer, her whole figure visible from head to shoes, with a calm, faintly amused expression, dark hair gathered in a low bun at the nape, and both arms hanging loosely, hands slightly away from her hips. She wears a top and a layered skirt. The salt-white top is fitted through the body, with a shallow boat neckline, a plain front without buttons, and softly full three-quarter sleeves gathered into narrow cuffs at mid-forearm. It is tucked into a narrow salt-white waistband at the natural waist. The under-skirt is a slim, silver-grey column ending just above the ankles. Over it hang two long, rounded amber-orange panels, one on each side. They touch only at the center front of the waistband, then curve apart, leaving a tall inverted V that reveals the silver-grey skirt. Each panel wraps around one hip, shaped by one curved vertical seam at the side, and reaches its lowest rounded point at mid-calf. A thin salt-white cord is tied in one single knot on the waistband exactly where the panels meet, its two equal ends hanging a hand's length. The free panel edges lift slightly, as if she has just stopped turning. She wears plain silver-grey low-heeled pumps.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her dark hair is gathered in a low bun at the nape, her face is not visible, and both arms hang loosely. The fitted salt-white top has a shallow boat-shaped back neckline, one vertical dart on each side, and a center back opening closed by five small salt-white covered buttons from neckline to waist. Its softly full three-quarter sleeves are gathered into narrow cuffs at mid-forearm. The top is tucked into the narrow salt-white waistband, which is plain at the back, with no cord and no knot. The two long, rounded amber-orange panels come around the hips and touch only at the center back of the waistband, then curve apart, leaving a tall inverted V. Each panel has one curved vertical seam at the side and reaches its lowest rounded point at mid-calf. Between them, the slim silver-grey under-skirt ends just above the ankles, with a center back seam and one short vent at its hem. The skirt shows no visible closure. She wears plain silver-grey low-heeled pumps."
+  "exercise": "剪一條兩指寬、末端放成匙形的黑紙帶，上端用圖釘固定在紙上當軸心，左右擺動，用鉛筆描下匙尖走過的弧。再把軸心上移、下移各描一次，比較三道弧的深淺，選一道當裙襬的線，30分鐘內完成。",
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman stands facing the viewer, her whole figure visible from head to shoes, with a quiet, attentive expression, black hair in a short, neat ponytail at the nape, and both arms held a little away from her body. She wears a one-piece long-sleeved dress. The feather-white bodice has a deep V neckline ending just above the natural waist, and wide batwing sleeves cut in one with the bodice, loose from shoulder to elbow, then narrow and close-fitting to the wrist. The waist is fitted, with no front buttons. The dusty dawn-pink skirt is cut on the bias, smooth over the hips and gently flaring to mid-calf, its hem curving slightly lower at the center. One narrow ink-black band, two fingers wide, lies flat along both edges of the V neckline, joins into a single strip at its point, and is stitched down as far as the waist seam. Below the waist the strip hangs free over the center of the skirt and widens into a flat, rounded spoon shape just below the knees, swinging toward the left side of the image as she steps. Beneath its tip, two fine curved tucks run across the lower skirt like concentric arcs, lowest at the center. She wears plain ink-black flat ankle boots.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her black hair is in a short, neat ponytail at the nape, her face is not visible, and both arms are held a little away from her body. The one-piece dress has a feather-white bodice with wide batwing sleeves cut in one with the back, loose from shoulder to elbow, then narrow and close-fitting to the wrist. The narrow ink-black band circles the back of the neck and lies flat, fastened at the center by one small ink-black covered button. Below it, a concealed zipper runs down the center back seam to the hips, seen only as a fine line. One slim vertical dart on each side shapes the fitted natural waist. The dusty dawn-pink bias-cut skirt is smooth over the hips and gently flares to mid-calf, its hem curving slightly lower at the center, with no slit. Two fine curved tucks run across the lower skirt from side seam to side seam like concentric arcs, lowest at the center. The deep V neckline and the free-hanging spoon-shaped strip belong only to the front and do not appear here. She wears plain ink-black flat ankle boots."
 }
