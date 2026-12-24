@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-24",
+  "solarTerm": "冬至",
+  "poeticLine": "北風翻過一面，日頭就住進琥珀裡",
+  "title": "曬場琥珀",
+  "keyword": "烏魚子",
+  "concept": "冬至前後，烏魚隨冷水南下，西南沿海的曬場排開一片片烏魚子。卵囊天生成對，頂端相連，棉線在那裡紮緊，兩片才各自垂開。設計取的就是這個結：腰前一點收住，兩片琥珀色長瓣繞過左右胯側，到後腰再相會；瓣緣一路圓下去，最低處落在小腿兩側。上身是抹過鹽的白，安靜，只讓袖子鼓起一點風。站定時，前後各開一道尖長的縫，露出銀灰窄裙；一轉身，兩瓣輪流盪開，像木板上的烏魚子，剛被翻過一面。",
+  "palette": [
+    {"name": "烏金琥珀", "hex": "#B65A1E"},
+    {"name": "鹽霜白", "hex": "#EFE8DB"},
+    {"name": "魚背銀灰", "hex": "#8B949A"}
+  ],
+  "silhouette": "上衣加裙，兩件式。上衣鹽霜白，淺船形領，合身，下襬收進裙腰；七分燈籠袖從肩頭微蓬，到前臂中段收進窄袖口。裙子腰線在自然腰，窄腰頭鹽霜白；底層是魚背銀灰窄長裙，垂到腳踝上方；外層是兩片烏金琥珀長瓣，微挺，左右各一，從前腰中央繞過胯側接到後腰中央，胯部留出弧形鬆份，最低處在小腿中段。腳上是銀灰素面低跟淺口鞋。",
+  "construction": [
+    "兩片長瓣只在前腰與後腰的中央相碰，往下各自彎開，前後都留出一道倒V形開口，銀灰窄裙從中間露出來。",
+    "前腰中央一條鹽霜白細繩打成單結，兩端等長，垂約一掌；結正好壓在兩瓣相接的那一點，全身只有這一個結。",
+    "每片長瓣的正側面有一道弧形接縫，從腰頭彎到圓襬，把胯側撐出飽滿的弧；上衣的開口藏在背後，後中五顆同色小包釦。"
+  ],
+  "exercise": "用描圖紙剪兩片等長的圓底長瓣，塗上琥珀色，頂端以棉線紮在一起，掛到窗邊看透光。再剪三種瓣緣弧度，比較中央開口的寬窄，選出垂下來最飽滿的一種，描下輪廓，30分鐘內完成。",
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman stands facing the viewer, her whole figure visible from head to shoes, with a calm, faintly amused expression, dark hair gathered in a low bun at the nape, and both arms hanging loosely, hands slightly away from her hips. She wears a top and a layered skirt. The salt-white top is fitted through the body, with a shallow boat neckline, a plain front without buttons, and softly full three-quarter sleeves gathered into narrow cuffs at mid-forearm. It is tucked into a narrow salt-white waistband at the natural waist. The under-skirt is a slim, silver-grey column ending just above the ankles. Over it hang two long, rounded amber-orange panels, one on each side. They touch only at the center front of the waistband, then curve apart, leaving a tall inverted V that reveals the silver-grey skirt. Each panel wraps around one hip, shaped by one curved vertical seam at the side, and reaches its lowest rounded point at mid-calf. A thin salt-white cord is tied in one single knot on the waistband exactly where the panels meet, its two equal ends hanging a hand's length. The free panel edges lift slightly, as if she has just stopped turning. She wears plain silver-grey low-heeled pumps.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her dark hair is gathered in a low bun at the nape, her face is not visible, and both arms hang loosely. The fitted salt-white top has a shallow boat-shaped back neckline, one vertical dart on each side, and a center back opening closed by five small salt-white covered buttons from neckline to waist. Its softly full three-quarter sleeves are gathered into narrow cuffs at mid-forearm. The top is tucked into the narrow salt-white waistband, which is plain at the back, with no cord and no knot. The two long, rounded amber-orange panels come around the hips and touch only at the center back of the waistband, then curve apart, leaving a tall inverted V. Each panel has one curved vertical seam at the side and reaches its lowest rounded point at mid-calf. Between them, the slim silver-grey under-skirt ends just above the ankles, with a center back seam and one short vent at its hem. The skirt shows no visible closure. She wears plain silver-grey low-heeled pumps."
+}
