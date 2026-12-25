@@ -1,31 +1,27 @@
 {
   "date": "2026-12-25",
   "solarTerm": "冬至",
-  "poeticLine": "一天的重量，在椅上坐成幾層",
-  "title": "夜歸層層",
-  "keyword": "沉積",
-  "concept": "最長的夜不是一下子落下來的，它一層壓著一層，慢慢有了厚度。晚歸的人進門，大衣放上椅背，圍巾搭上去，再疊一件毛衣，一天的重量在那裡停住，身體才輕了。這股力落在一件平常的背心裙上，上身平整，過了胯部布開始往下沉，疊出三道越來越深的橫褶，在小腿被窄窄的裙邊托住。褶底透出一點柚黃，是屋裡留著的光。",
+  "poeticLine": "天暗得早，衣角多了一點重量",
+  "title": "衣角有人牽",
+  "keyword": "牽引",
+  "concept": "冬至前後，天光早早退場，路口的人群一下子變得很密。大人兩手提著東西，孩子搆不到手，便攥住裙側的一角。那股力很小，卻有清楚的去處：從腰的一邊斜斜往下，把整片裙布拉向另一側，到小小的掌心為止。過了掌心，布忽然鬆開，散成一扇柔軟的褶，露出一線被握暖的桃色。上衣安安靜靜，裙子的另一側也照常垂著，只有被牽住的地方，記得有人跟在身邊。",
   "palette": [
-    {
-      "name": "夜歸石墨",
-      "hex": "#3F4348"
-    },
-    {
-      "name": "呵氣水藍",
-      "hex": "#BCD0DA"
-    },
-    {
-      "name": "留燈柚黃",
-      "hex": "#E3C44F"
-    }
+    {"name": "松針墨綠", "hex": "#23443B"},
+    {"name": "燕麥暖灰", "hex": "#CFC5B4"},
+    {"name": "掌心桃", "hex": "#E59A7F"}
   ],
-  "silhouette": "兩件式。水藍襯衫，尖角小翻領，前中五顆釦，長袖直筒收窄袖口。外穿石墨色無袖背心裙，方形領口，寬肩帶，上身合身，自然腰線，腰到胯平順，胯部以下微蓬，長到小腿中段，裙邊以3公分窄邊收住。",
+  "silhouette": "兩件式。燕麥暖灰的合身上衣，小立領貼著頸根，肩線自然，長袖直而窄，到手腕，下襬收進裙腰，正面沒有開口，後領中央藏一道短拉鍊。松針墨綠的A字長裙，腰線在自然腰，窄腰頭平整，腰到胯合身，往下漸寬，後中藏隱形拉鍊。服裝右側裙襬落在小腿中段，向服裝左側緩緩降低，最低處在腳踝上方。服裝左側大腿中段有一枚掌心桃的寬布環，握住斜拉過來的裙褶。",
   "construction": [
-    "裙身三道水平橫褶由上到下漸深，依序為4、6、8公分，環繞一整圈",
-    "每道橫褶底面為柚黃色，只在褶子下緣露出細細一線",
-    "最下方的窄裙邊托住第三道褶，裙圍寬裕，走路與坐下都不受限"
+    "五道斜褶從服裝右側腰頭出發，橫過裙身，越往下靠得越近，在服裝左側大腿中段聚成一束",
+    "掌心桃布環約5公分寬，從服裝左側脅邊繞出來，平平包住褶束，像一隻握著衣角的小手，沒有結也沒有垂帶",
+    "布環以下，褶子放開成扇形，服裝左側脅邊夾著一片細長的掌心桃三角布，走動時才露出來"
   ],
-  "exercise": "取一塊30公分見方的胚布，水平疊出4、6、8公分三道褶，只固定兩側，垂直掛起來觀察布往下沉的樣子，用鉛筆記下陰影最深的位置。",
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman faces the viewer, shown complete from head to toe, her black hair in a loose low bun with a few strands at the temples, her expression quiet and at ease, her shoulders dropped, one hand holding the other wrist loosely in front of her waist. She wears a pale water-blue cotton shirt with a small pointed collar, five small buttons down the center front, and straight long sleeves gathered into narrow cuffs. Over it is a graphite-gray sleeveless wool pinafore dress with a square neckline, wide shoulder straps, a fitted bodice and a natural waistline, so the shirt collar, the top two shirt buttons and the sleeves are visible. The pinafore is smooth and flat from the straps to the hips. Below the hips the skirt cloth sinks into three horizontal folds circling the whole skirt, one under another, each deeper than the one above. The third fold rests on a narrow graphite hem band at mid-calf, which holds the weight and gives the skirt a gently full lower shape. A thin line of pomelo-yellow underside shows beneath the lower edge of each fold. She wears dark tights and plain flat black leather shoes. The pinafore has no buttons, no pockets, no belt and no vertical pleats.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her black hair is in a loose low bun at the nape, her face not visible. Her elbows are slightly bent, her hands hidden in front. The pale water-blue cotton shirt shows the back of its small collar, a plain yoke and straight long sleeves gathered into narrow cuffs. Over it is the graphite-gray sleeveless wool pinafore dress with a square back neckline, wide shoulder straps, a fitted bodice with one vertical dart on each side, and a natural waistline. One concealed zipper runs along the center back seam from the neckline to the hips. Below the smooth hips the same three horizontal folds continue around the skirt at the same heights as the front, each deeper than the one above, with a thin line of pomelo-yellow underside beneath each lower edge. The third fold rests on the narrow graphite hem band at mid-calf, with no slit. The shirt buttons belong to the front only; the back has no buttons, pockets or belt. She wears dark tights and plain flat black leather shoes."
+  "exercise": "剪一塊40×50公分的薄胚布，上緣固定在桌邊或人台腰線。用兩指捏住左下方一點，往斜下方輕拉，看布自己拉出幾道褶；用珠針固定，再以5公分寬的布條包住捏點。拍下三種捏點高度，選出上方最緊、下方最鬆的一個。",
+  "scenes": [
+    {"scene": "月台等車", "description": "傍晚的捷運月台，人站在候車線後，側身望向隧道口駛近的車燈。鏡頭在幾步外的側後方，看得到背面，冷白的燈光落在地磚上。"},
+    {"scene": "版畫工作室", "description": "上午的版畫工作室，人站在長木桌旁，低頭掀起一張剛印好的紙。北面的窗光平均而柔和，鏡頭從桌子另一端取側面全身。"},
+    {"scene": "河堤散步", "description": "冬日午後三點的河堤步道，人沿著草坡慢慢往前走，遠處有橋。低斜的陽光從側面照來，鏡頭跟在後方，拍下走遠的背影。"}
+  ],
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman faces the viewer, shown complete from head to toe, with a chin-length black bob tucked behind one ear and a calm, faintly amused expression. Her weight rests on one leg, both arms hanging loosely away from the skirt, hands empty. She wears a fitted oatmeal-grey top with a small plain stand collar, natural shoulders and slim straight wrist-length sleeves, tucked in, with no front opening and no buttons. Her high-waisted pine-green A-line skirt has a narrow flat waistband and is smooth over the hips. The hem slopes: mid-calf on the garment's right side, just above the ankle on the garment's left side. Plain dark ankle boots. Five taut diagonal folds start at the waistband on the garment's right side, cross the front of the skirt and draw closer together until they meet at mid-thigh on the garment's left side. There a flat, plain peach fabric band, 5 cm wide, comes out of the side seam and wraps snugly around the gathered folds, with no knot, no bow and no hanging ends. Below the band the folds release into a soft open fan reaching the lowest part of the hem, showing a slim peach triangular inset at the side seam. The rest of the skirt hangs smooth and quiet.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her chin-length black bob falls evenly at the nape and her face is not visible; her arms hang loosely away from the skirt, hands empty. She wears the same fitted oatmeal-grey top with a small plain stand collar, natural shoulders and slim straight wrist-length sleeves, tucked in. A short concealed zipper runs down the center back from the collar, with no buttons. The same high-waisted pine-green A-line skirt has a narrow flat waistband, two short waist darts and a concealed zipper at the center back. The back of the skirt is one smooth, quiet surface with no diagonal folds and no slit. The hem slopes the same way: mid-calf on the garment's right side, just above the ankle on the garment's left side. At mid-thigh on the garment's left side, only the narrow edge of the peach band is visible where it enters the side seam; the band does not cross the back. Below it, a slim peach triangular inset opens at the same side seam, and the edge of the soft fan of folds shows just beyond it. Plain dark ankle boots."
 }
