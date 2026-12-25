@@ -1,22 +1,31 @@
 {
   "date": "2026-12-25",
   "solarTerm": "冬至",
-  "poeticLine": "夜太長，先把風攏在胸前",
-  "title": "一手攏夜",
-  "keyword": "收攏",
-  "concept": "冬至的街口，風從一側推來，路上的人都做同一個動作：一手抓住大衣，往胸前攏緊，低頭走進最長的夜。這件大衣把那一下留住了。畫面右側的前片被一路拉過胸口，在另一側鎖骨下停住，布面繃出一束斜斜的褶，全都朝那一點奔去；攏不完的布從那裡垂落，翻出一角風青。停住它的是一枚同色布條打的盤扣，像還沒鬆開的手指。大衣的其餘部分照舊安靜，肩是肩，袖是袖，風只經過這一處。",
+  "poeticLine": "門很窄，夜先側過身來",
+  "title": "夜側過身",
+  "keyword": "側讓",
+  "concept": "冬至的夜占滿了整條路，再往前，就得讓一讓了。窄門口也是這樣：一個要進，一個要出，先到的那位側過身，空出一條路。這件長襯衫裙把側身的那一下穿在身上。門襟本來該從喉嚨一路直落到腳邊，走到胸口卻轉了彎，繞過腰，讓到身體的一側才往下走。整片布跟著被帶過去，在腰間牽出幾道斜褶。讓開的地方沒有扣上，一邁步，橘色的裡襟就亮出來，像門縫裡先過來的那個人。",
   "palette": [
-    {"name": "暮火赭紅", "hex": "#A23A22"},
-    {"name": "風青", "hex": "#A6C7C2"},
-    {"name": "夜褐", "hex": "#2B2220"}
+    {
+      "name": "深夜茄紫",
+      "hex": "#43223F"
+    },
+    {
+      "name": "讓路橘",
+      "hex": "#E5602B"
+    },
+    {
+      "name": "門邊霧灰",
+      "hex": "#C8C3BD"
+    }
   ],
-  "silhouette": "三件式：大衣、上衣、長褲。大衣暮火赭紅，裡子風青，無領片，肩線俐落，直筒長袖到手腕，衣長到小腿中段；畫面右側前片特別寬，拉過胸前，扣在畫面左側鎖骨下方，前襬因此由畫面右側的小腿中段斜斜提到畫面左側的大腿中段；畫面左側前片在底下照常直垂。上衣風青，貼身圓領。長褲夜褐，高腰，直筒寬鬆，褲腳到腳踝。",
+  "silhouette": "三件式：長襯衫裙、高領上衣、長褲。長襯衫裙深夜茄紫，尖角襯衫領，肩線俐落，直筒長袖配襯衫袖口，衣身微寬，沒有腰帶，裙襬到小腿中段；讓路橘的門襟從領口正中出發，在胸口下轉彎，繞過腰，到服裝左側的胯邊，再沿身側直落到裙襬。內搭門邊霧灰貼身高領，只露在頸間。長褲深夜茄紫，直筒，褲腳到腳踝。",
   "construction": [
-    "約八道繃緊的斜褶從畫面右側腰胯出發，越收越密，全部集中到畫面左側鎖骨下的一點，是全身唯一的重點。",
-    "那一點只用一枚布條盤成的盤扣扣住，與大衣同色，約拇指大小；它真的承受整片前襟的拉力，解開後大衣就恢復成平常的樣子。",
-    "扣點以外多出的布自然垂成一道摺疊的尖角，落到腰際，邊緣翻出風青裡子；提起的前襬也露出同一線風青。"
+    "橘色門襟約三指寬，是全身唯一的亮色線條：上段在正中，中段彎過腰，下段落在服裝左側身側，一條線走完，沒有中斷。",
+    "門襟上六顆同色平釦，從領口扣到胯邊為止；胯以下不扣，形成一道側邊開口，走動時翻出橘色裡襟。",
+    "約五道柔軟斜褶從服裝右側腰間出發，順著門襟的彎度收向服裝左側胯邊；領、肩、袖維持一件普通襯衫的樣子。"
   ],
-  "exercise": "穿上一件舊大衣，用一手把前襟抓到另一側鎖骨下，對著鏡子拍照，描下布上每一道褶的走向。再換到胸口、腰側各試一次，選出力道最清楚的一點，30分鐘內完成。",
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman with the presence of an art director walks toward the viewer, her whole figure visible from head to shoes, with a cool, composed gaze and a sleek, dark, chin-length bob. Her hand on the right side of the image rests in her coat pocket. She wears a modern, solid-colored three-piece outfit. The main piece is a long, straight, burnt-red tailored overcoat, collarless, with clean shoulders and straight sleeves to the wrists. The coat front on the right side of the image is cut extra wide and pulled tightly across her chest to one point just below the collarbone on the left side of the image. About eight taut diagonal folds start at the hip on the right side of the image and converge sharply at that point, where a single thumb-sized knotted fabric button in the same burnt red holds them. The spare cloth beyond the button falls to the waist in one folded, pointed drape, showing a pale blue-green lining. The pulled front hem rises diagonally from mid-calf on the right side of the image to mid-thigh on the left side of the image, edged with the same lining. Beneath it, the other coat front hangs straight to mid-calf. A pale blue-green round-neck top shows slightly at the neck. Loose, straight dark-brown trousers reach the ankles. She wears plain dark flat shoes.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her sleek, dark, chin-length bob is seen from behind and her face is not visible. Her hand on the left side of the image rests in her coat pocket. The long, straight, burnt-red tailored overcoat is collarless at the back neck, with clean shoulders and straight sleeves to the wrists. The back is calm and smooth: one center back seam runs from the neckline to a single vent that opens from the knee down, with one long, gently curved seam on each side. The back hem is level at mid-calf. The back has no diagonal folds, no knotted button, no drape and no visible lining, because those belong only to the front. The pale blue-green top is hidden by the coat. Below the hem, loose, straight dark-brown trousers reach the ankles. She wears plain dark flat shoes."
+  "exercise": "拿一件舊襯衫，扣好後把前襟往身側拉轉，讓門襟下端落到胯邊，用珠針固定。試轉一點、轉一半、轉到底三種程度，拍下正面比較腰間的褶，選出最像側身的一種，30分鐘內完成。",
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman with the presence of an art director walks toward the viewer, her whole figure visible from head to shoes, with a calm, knowing gaze and sleek dark hair tied in a low ponytail. Her hand on the garment's right side rests in her trouser pocket. She wears a modern, solid-colored three-piece outfit. The main piece is a long, slightly loose shirt dress in deep aubergine purple, with a classic pointed shirt collar, clean shoulders, straight long sleeves with buttoned cuffs, no belt, and a hem at mid-calf. Its button placket is vivid orange, three fingers wide, and travels off course in one unbroken line: it starts at the center of the collar, runs straight down to below the chest, curves across the waist to the hip on the garment's left side, then drops straight down that side to the hem. Six flat orange buttons follow the line from collar to hip. About five soft diagonal folds sweep across the waist from the garment's right side, pulled toward that hip. Below the hip the placket is unbuttoned, and the side opening swings apart with her step, showing its orange facing. A close-fitting pale-grey turtleneck shows only at her neck. Straight aubergine trousers reach the ankles. She wears plain dark flat shoes.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her sleek dark hair is tied in a low ponytail and her face is not visible. Her hand on the garment's right side rests in her trouser pocket. The long, slightly loose shirt dress in deep aubergine purple has a classic pointed shirt collar, clean shoulders, straight long sleeves with buttoned cuffs, no belt, and a hem at mid-calf. The back is calm: one straight horizontal yoke seam crosses the shoulder blades, and below it the cloth falls smooth, with no center opening, no pleats and no buttons. On the garment's left side, the side opening runs from the hip down to the hem and swings slightly apart, showing a narrow line of vivid orange facing. The curved orange placket, its six buttons and the diagonal waist folds belong only to the front and do not appear here. The pale-grey turtleneck shows only at her neck. Straight aubergine trousers reach the ankles. She wears plain dark flat shoes."
 }
