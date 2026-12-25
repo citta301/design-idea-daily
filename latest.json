@@ -1,22 +1,22 @@
 {
   "date": "2026-12-25",
   "solarTerm": "冬至",
-  "poeticLine": "天未亮透，長喙先把水面掃成粉色",
-  "title": "琵鷺掃曉",
-  "keyword": "黑面琵鷺",
-  "concept": "冬至前後，黑面琵鷺在台南的淺塭過冬。尋食時長喙半張，探進水裡左右橫掃，走一步，掃一弧，碰到魚才合上。衣服取的是這個動作：一道墨黑窄帶繞過頸後，沿領口兩側落下，在腰上合成一條，過了腰便鬆開，垂到膝下，末端攤成扁圓的匙形。裙上兩道弧褶，是匙尖擺盪時會走過的路，最低點都在正中。白袖上寬下窄，抬手像剛要展翅。站著時黑帶靜靜垂直，一邁步，它就在曉色裡左右掃水。",
+  "poeticLine": "夜吸滿了，還沒有吐出來",
+  "title": "屏住的夜",
+  "keyword": "屏息",
+  "concept": "一呼一吸之間，有極短的一刻什麼都不動。冬至就是那一刻：夜已經吸到最滿，天光還沒開始吐。這套衣服把那口氣留在身上。鈷藍外套從肩頭一路鼓起，到手肘的高度最寬，再往下沉，眼看就要滿出來，卻在胯上被一道焦褐寬帶穩穩收住。帶子以下，氣息忽然變細，只剩兩道筆直的長褲。頸間露出一小截冰粉，是還含在裡面的體溫。站著是靜止的，一走動，那團藍就慢半拍地起伏，像終於要呼吸。",
   "palette": [
-    {"name": "冬羽白", "hex": "#F1ECE2"},
-    {"name": "長喙墨", "hex": "#25262A"},
-    {"name": "曉塭灰粉", "hex": "#BE9092"}
+    {"name": "屏息鈷藍", "hex": "#1F45C4"},
+    {"name": "夜底焦褐", "hex": "#33231E"},
+    {"name": "含溫冰粉", "hex": "#EBC3CB"}
   ],
-  "silhouette": "一件式長袖洋裝，腰線在自然腰。上身冬羽白，深V領，領尖收在腰線上方約三指；蝙蝠袖從肩到肘寬鬆，肘下收窄貼到手腕，腰身合體。裙子曉塭灰粉，斜裁，腰臀服貼，往下漸漸放開，下襬落在小腿中段，正中略低、兩側略高。黑帶由領口垂到膝下。腳上是墨黑素面平底短靴，靴口在裙襬之下。",
+  "silhouette": "三件式：外套、高領上衣、長褲。外套鈷藍，無領片的寬圓領，衣身與袖子連成一片，沒有肩線；從肩頭圓圓鼓起，手肘高度最寬，約為肩寬的一倍半，往下收進胯上一道焦褐寬帶，帶寬約一掌。袖子過了手肘收窄，貼著前臂到手腕。內搭冰粉貼身高領，只在頸間露出。長褲鈷藍，修長筆直，褲管窄，褲腳到腳踝。",
   "construction": [
-    "墨黑窄帶約兩指寬，沿V領兩側平貼，在領尖合成一條；到腰線為止都縫住，腰線以下完全鬆開，末端放寬成扁圓匙形，停在膝下。",
-    "裙子下段有兩道同心弧形細褶，前後各自從側縫彎到側縫，最低點在正中；上面那道剛好在匙形末端下方，下襬也順著同一個弧度。",
-    "蝙蝠袖與上身連成一片，沒有袖襱線，腋下的鬆份垂成柔軟的弧；正面沒有釦子，開口是後中隱形拉鍊，頸後以一顆墨黑小包釦收住。"
+    "外套的圓是一整個量體：肩頭平順繃緊，往下慢慢放鬆成幾道深而軟的直褶，全部收進胯上的寬帶，布面微微垂過帶子上緣，是全身唯一的重點。",
+    "焦褐寬帶貼合胯部，平整無褶，與鼓起的衣身形成一鬆一緊；前中一道暗拉鍊從領口直通到帶子下緣，看不到釦子與拉鍊齒。",
+    "袖子由衣身直接延伸，手肘以上與圓形量體相連，手肘以下收成細長的窄袖，手臂活動時整片藍會跟著起伏。"
   ],
-  "exercise": "剪一條兩指寬、末端放成匙形的黑紙帶，上端用圖釘固定在紙上當軸心，左右擺動，用鉛筆描下匙尖走過的弧。再把軸心上移、下移各描一次，比較三道弧的深淺，選一道當裙襬的線，30分鐘內完成。",
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman stands facing the viewer, her whole figure visible from head to shoes, with a quiet, attentive expression, black hair in a short, neat ponytail at the nape, and both arms held a little away from her body. She wears a one-piece long-sleeved dress. The feather-white bodice has a deep V neckline ending just above the natural waist, and wide batwing sleeves cut in one with the bodice, loose from shoulder to elbow, then narrow and close-fitting to the wrist. The waist is fitted, with no front buttons. The dusty dawn-pink skirt is cut on the bias, smooth over the hips and gently flaring to mid-calf, its hem curving slightly lower at the center. One narrow ink-black band, two fingers wide, lies flat along both edges of the V neckline, joins into a single strip at its point, and is stitched down as far as the waist seam. Below the waist the strip hangs free over the center of the skirt and widens into a flat, rounded spoon shape just below the knees, swinging toward the left side of the image as she steps. Beneath its tip, two fine curved tucks run across the lower skirt like concentric arcs, lowest at the center. She wears plain ink-black flat ankle boots.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her black hair is in a short, neat ponytail at the nape, her face is not visible, and both arms are held a little away from her body. The one-piece dress has a feather-white bodice with wide batwing sleeves cut in one with the back, loose from shoulder to elbow, then narrow and close-fitting to the wrist. The narrow ink-black band circles the back of the neck and lies flat, fastened at the center by one small ink-black covered button. Below it, a concealed zipper runs down the center back seam to the hips, seen only as a fine line. One slim vertical dart on each side shapes the fitted natural waist. The dusty dawn-pink bias-cut skirt is smooth over the hips and gently flares to mid-calf, its hem curving slightly lower at the center, with no slit. Two fine curved tucks run across the lower skirt from side seam to side seam like concentric arcs, lowest at the center. The deep V neckline and the free-hanging spoon-shaped strip belong only to the front and do not appear here. She wears plain ink-black flat ankle boots."
+  "exercise": "裁一片正方形胚布，上緣平貼在人台肩線，下緣用窄布條在胯部收緊，往上推出鼓起的量。試三種布長，看哪一種垂過帶子時最像快要滿出來，正面拍照比較，30分鐘內完成。",
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman with the ease of an art director faces the viewer in a relaxed mid-step, her whole figure visible from head to shoes, with a calm, amused gaze, a short, softly tousled black crop, and both hands hanging loose. She wears a bold, sculptural three-piece outfit in plain solid colors. The main piece is an enormous rounded cobalt-blue jacket with a wide, collarless round neckline. Its body and sleeves are cut in one continuous piece with no shoulder seams. It lies smooth over the shoulders, then swells outward into one huge, rounded volume, widest at elbow height, about one and a half times the width of her shoulders. The volume loosens into a few deep, soft vertical folds and sinks slightly over a flat, close-fitting dark-brown band, one hand wide, that holds it firmly at the hips. Below the elbows the sleeves become slim and close to the forearms, ending at the wrists. A concealed zipper runs down the center front, seen only as a fine line, with no buttons. A close-fitting ice-pink turtleneck shows only at her neck. Below the band, narrow, straight cobalt-blue trousers run long and clean to the ankles, making a sharp contrast with the rounded jacket. She wears plain dark-brown flat shoes.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her short, softly tousled black crop is seen from behind, her face is not visible, and both hands hang loose. The enormous rounded cobalt-blue jacket has a wide, collarless round back neckline, and its body and sleeves are cut in one continuous piece with no shoulder seams. It lies smooth over the upper back, then swells outward into one huge, rounded volume, widest at elbow height, about one and a half times the width of her shoulders. One center back seam runs from the neckline down to the band. The volume loosens into a few deep, soft vertical folds and sinks slightly over a flat, close-fitting dark-brown band, one hand wide, that holds it firmly at the hips. The back has no zipper, no buttons and no vent. Below the elbows the sleeves become slim and close to the forearms, ending at the wrists. The ice-pink turtleneck shows only at her neck. Below the band, narrow, straight cobalt-blue trousers with a center back seam run long and clean to the ankles. She wears plain dark-brown flat shoes."
 }
