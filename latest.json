@@ -1,22 +1,22 @@
 {
   "date": "2026-12-25",
   "solarTerm": "冬至",
-  "poeticLine": "夜吸滿了，還沒有吐出來",
-  "title": "屏住的夜",
-  "keyword": "屏息",
-  "concept": "一呼一吸之間，有極短的一刻什麼都不動。冬至就是那一刻：夜已經吸到最滿，天光還沒開始吐。這套衣服把那口氣留在身上。鈷藍外套從肩頭一路鼓起，到手肘的高度最寬，再往下沉，眼看就要滿出來，卻在胯上被一道焦褐寬帶穩穩收住。帶子以下，氣息忽然變細，只剩兩道筆直的長褲。頸間露出一小截冰粉，是還含在裡面的體溫。站著是靜止的，一走動，那團藍就慢半拍地起伏，像終於要呼吸。",
+  "poeticLine": "夜太長，先把風攏在胸前",
+  "title": "一手攏夜",
+  "keyword": "收攏",
+  "concept": "冬至的街口，風從一側推來，路上的人都做同一個動作：一手抓住大衣，往胸前攏緊，低頭走進最長的夜。這件大衣把那一下留住了。畫面右側的前片被一路拉過胸口，在另一側鎖骨下停住，布面繃出一束斜斜的褶，全都朝那一點奔去；攏不完的布從那裡垂落，翻出一角風青。停住它的是一枚同色布條打的盤扣，像還沒鬆開的手指。大衣的其餘部分照舊安靜，肩是肩，袖是袖，風只經過這一處。",
   "palette": [
-    {"name": "屏息鈷藍", "hex": "#1F45C4"},
-    {"name": "夜底焦褐", "hex": "#33231E"},
-    {"name": "含溫冰粉", "hex": "#EBC3CB"}
+    {"name": "暮火赭紅", "hex": "#A23A22"},
+    {"name": "風青", "hex": "#A6C7C2"},
+    {"name": "夜褐", "hex": "#2B2220"}
   ],
-  "silhouette": "三件式：外套、高領上衣、長褲。外套鈷藍，無領片的寬圓領，衣身與袖子連成一片，沒有肩線；從肩頭圓圓鼓起，手肘高度最寬，約為肩寬的一倍半，往下收進胯上一道焦褐寬帶，帶寬約一掌。袖子過了手肘收窄，貼著前臂到手腕。內搭冰粉貼身高領，只在頸間露出。長褲鈷藍，修長筆直，褲管窄，褲腳到腳踝。",
+  "silhouette": "三件式：大衣、上衣、長褲。大衣暮火赭紅，裡子風青，無領片，肩線俐落，直筒長袖到手腕，衣長到小腿中段；畫面右側前片特別寬，拉過胸前，扣在畫面左側鎖骨下方，前襬因此由畫面右側的小腿中段斜斜提到畫面左側的大腿中段；畫面左側前片在底下照常直垂。上衣風青，貼身圓領。長褲夜褐，高腰，直筒寬鬆，褲腳到腳踝。",
   "construction": [
-    "外套的圓是一整個量體：肩頭平順繃緊，往下慢慢放鬆成幾道深而軟的直褶，全部收進胯上的寬帶，布面微微垂過帶子上緣，是全身唯一的重點。",
-    "焦褐寬帶貼合胯部，平整無褶，與鼓起的衣身形成一鬆一緊；前中一道暗拉鍊從領口直通到帶子下緣，看不到釦子與拉鍊齒。",
-    "袖子由衣身直接延伸，手肘以上與圓形量體相連，手肘以下收成細長的窄袖，手臂活動時整片藍會跟著起伏。"
+    "約八道繃緊的斜褶從畫面右側腰胯出發，越收越密，全部集中到畫面左側鎖骨下的一點，是全身唯一的重點。",
+    "那一點只用一枚布條盤成的盤扣扣住，與大衣同色，約拇指大小；它真的承受整片前襟的拉力，解開後大衣就恢復成平常的樣子。",
+    "扣點以外多出的布自然垂成一道摺疊的尖角，落到腰際，邊緣翻出風青裡子；提起的前襬也露出同一線風青。"
   ],
-  "exercise": "裁一片正方形胚布，上緣平貼在人台肩線，下緣用窄布條在胯部收緊，往上推出鼓起的量。試三種布長，看哪一種垂過帶子時最像快要滿出來，正面拍照比較，30分鐘內完成。",
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman with the ease of an art director faces the viewer in a relaxed mid-step, her whole figure visible from head to shoes, with a calm, amused gaze, a short, softly tousled black crop, and both hands hanging loose. She wears a bold, sculptural three-piece outfit in plain solid colors. The main piece is an enormous rounded cobalt-blue jacket with a wide, collarless round neckline. Its body and sleeves are cut in one continuous piece with no shoulder seams. It lies smooth over the shoulders, then swells outward into one huge, rounded volume, widest at elbow height, about one and a half times the width of her shoulders. The volume loosens into a few deep, soft vertical folds and sinks slightly over a flat, close-fitting dark-brown band, one hand wide, that holds it firmly at the hips. Below the elbows the sleeves become slim and close to the forearms, ending at the wrists. A concealed zipper runs down the center front, seen only as a fine line, with no buttons. A close-fitting ice-pink turtleneck shows only at her neck. Below the band, narrow, straight cobalt-blue trousers run long and clean to the ankles, making a sharp contrast with the rounded jacket. She wears plain dark-brown flat shoes.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her short, softly tousled black crop is seen from behind, her face is not visible, and both hands hang loose. The enormous rounded cobalt-blue jacket has a wide, collarless round back neckline, and its body and sleeves are cut in one continuous piece with no shoulder seams. It lies smooth over the upper back, then swells outward into one huge, rounded volume, widest at elbow height, about one and a half times the width of her shoulders. One center back seam runs from the neckline down to the band. The volume loosens into a few deep, soft vertical folds and sinks slightly over a flat, close-fitting dark-brown band, one hand wide, that holds it firmly at the hips. The back has no zipper, no buttons and no vent. Below the elbows the sleeves become slim and close to the forearms, ending at the wrists. The ice-pink turtleneck shows only at her neck. Below the band, narrow, straight cobalt-blue trousers with a center back seam run long and clean to the ankles. She wears plain dark-brown flat shoes."
+  "exercise": "穿上一件舊大衣，用一手把前襟抓到另一側鎖骨下，對著鏡子拍照，描下布上每一道褶的走向。再換到胸口、腰側各試一次，選出力道最清楚的一點，30分鐘內完成。",
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman with the presence of an art director walks toward the viewer, her whole figure visible from head to shoes, with a cool, composed gaze and a sleek, dark, chin-length bob. Her hand on the right side of the image rests in her coat pocket. She wears a modern, solid-colored three-piece outfit. The main piece is a long, straight, burnt-red tailored overcoat, collarless, with clean shoulders and straight sleeves to the wrists. The coat front on the right side of the image is cut extra wide and pulled tightly across her chest to one point just below the collarbone on the left side of the image. About eight taut diagonal folds start at the hip on the right side of the image and converge sharply at that point, where a single thumb-sized knotted fabric button in the same burnt red holds them. The spare cloth beyond the button falls to the waist in one folded, pointed drape, showing a pale blue-green lining. The pulled front hem rises diagonally from mid-calf on the right side of the image to mid-thigh on the left side of the image, edged with the same lining. Beneath it, the other coat front hangs straight to mid-calf. A pale blue-green round-neck top shows slightly at the neck. Loose, straight dark-brown trousers reach the ankles. She wears plain dark flat shoes.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her sleek, dark, chin-length bob is seen from behind and her face is not visible. Her hand on the left side of the image rests in her coat pocket. The long, straight, burnt-red tailored overcoat is collarless at the back neck, with clean shoulders and straight sleeves to the wrists. The back is calm and smooth: one center back seam runs from the neckline to a single vent that opens from the knee down, with one long, gently curved seam on each side. The back hem is level at mid-calf. The back has no diagonal folds, no knotted button, no drape and no visible lining, because those belong only to the front. The pale blue-green top is hidden by the coat. Below the hem, loose, straight dark-brown trousers reach the ankles. She wears plain dark flat shoes."
 }
