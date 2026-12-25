@@ -1,45 +1,35 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "solarTerm": "冬至",
-  "poeticLine": "夜太長，先靠一會兒，天就轉亮",
-  "title": "肩上有人睡著",
-  "keyword": "倚靠",
-  "concept": "冬至的夜最長，也最沉。沉到撐不住的時候，便往一旁傾過去，靠上一個不動的地方。末班車裡，睡著的人慢慢歪下頭，落在鄰座的肩上；那個肩膀沒有移開，只是坐得更直。酒紅的布從服裝左側肩頭開始傾斜，一路滑向服裝右側的胯邊，在一道青瓷色的直柱上停住，堆成三道柔軟的褶。一斜一直，像「人」字的兩筆，少了哪一筆都站不穩。",
+  "poeticLine": "樹把一年的紅，慢慢還給水面",
+  "title": "紅過水面",
+  "keyword": "落羽松倒影",
+  "concept": "遠遠走來，先看見的是輪廓：高領、極細的腰，兩只袖子在手肘下鼓成飽滿的弧，百褶從腰間一路散開。上身是落羽松的鏽紅，往下慢慢淡成水的灰藍，一道斜長的衣襬垂到膝邊，每走一步就輕輕盪開。冬至的白天最短，日光斜斜貼著水面，台灣池邊的落羽松正紅到最深，細羽般的葉子一陣一陣落下，樹站在水裡，也站在自己的倒影上。這片景留在衣服裡：肩頭的羽葉繡得最密，順著袖子越落越疏；裙子正中一面平整的灰藍，是無風的池水，水線橫在膝上，線上的樹筆直，線下的樹微微晃開。馬面裙原有的平與褶，正好一半是靜水，一半是樹影。",
   "palette": [
     {
-      "name": "末班酒紅",
-      "hex": "#6B2435"
+      "name": "落羽鏽紅",
+      "hex": "#A4502F"
     },
     {
-      "name": "青瓷淺綠",
-      "hex": "#B5CDBF"
+      "name": "冬池灰藍",
+      "hex": "#A9BBC4"
     },
     {
-      "name": "鴿羽灰",
-      "hex": "#A9A8AB"
+      "name": "樹幹深褐",
+      "hex": "#4A332A"
+    },
+    {
+      "name": "斜陽淡金",
+      "hex": "#D9B27C"
     }
   ],
-  "silhouette": "兩件。外層是酒紅色直身長洋裝，圓領，寬鬆的五分袖，沒有腰線，下襬平直，落在小腿中段；衣身離身約一個拳頭，只有前片往服裝右側傾，在胯邊堆出份量。服裝右側從胯部到下襬立著一道青瓷淺綠的直條，正面寬約 18 公分，繞過側邊到後片。內層是鴿羽灰貼身高領長袖上衣，露出領子與前臂。",
+  "silhouette": "兩件，由明代襖裙改良。上衣是鏽紅立領斜襟短襖，領高約 5 公分，胸與腰貼身；琵琶袖上臂合身，手肘以下鼓成大圓弧，再收進深褐窄袖口，袖色由鏽紅淡到灰藍，肩袖的羽葉用深鏽紅與淡金繡成。衣襬斜裁，服裝左側只到腰線，往服裝右側一路垂長，在膝邊收成尖角，前後相連。下身是高腰馬面裙，長及腳踝，深褐寬腰頭緊束腰線；前後正中各一面平整的灰藍裙門，兩側是深壓褶，腰臀服貼，往下散成鐘形，由鏽紅漸層到灰藍。",
   "construction": [
-    "三道柔軟的斜褶從服裝左側肩線出發，越過胸前，越靠近服裝右側胯邊越深，最後一起停在直條頂端。",
-    "青瓷淺綠直條的頂端是平的，酒紅布在上面鼓起，微微蓋過邊緣約 5 公分，像頭枕在肩上；直條本身平整，沒有褶。",
-    "後中一道隱形拉鍊，正面沒有開合；服裝左側脇邊從膝下開衩到下襬，走路與上樓梯都有餘裕。"
+    "斜襟從領口正中彎向服裝右側腋下，滾一道深褐細邊，以三枚深褐盤扣合起：領口一枚、鎖骨一枚、腋下一枚。",
+    "前後裙門都繡著成排的落羽松，水線橫在膝的高度；線上是鏽紅直立的樹，線下是同一排樹的倒影，針腳變疏，顏色變淡。",
+    "兩側壓褶在腰臀處收得又薄又平，過了臀線才打開；褶的內側是深褐色，走動時一明一暗，像樹幹基部的稜。"
   ],
-  "exercise": "剪一塊 40 公分見方的薄胚布，上緣一角固定在人台肩點，另一側往斜下方推，讓布停在一條直立的硬紙板頂端。試三種份量：多 4、8、12 公分，各拍一張，選出看得見重量、又不顯臃腫的那一個。",
-  "scenes": [
-    {
-      "scene": "五金行挑把手",
-      "description": "上午的老五金行，在整面抽屜牆前低頭比較兩個黃銅把手。門口的日光斜斜照進走道，鏡頭從走道另一端拍側面全身。"
-    },
-    {
-      "scene": "圖書館還書",
-      "description": "午後的圖書館，抱著幾本厚畫冊穿過書架，往還書檯走去。高窗的光落在木地板上，鏡頭從身後幾步拍背面全身。"
-    },
-    {
-      "scene": "夜裡修椅子",
-      "description": "入夜後的自家工作間，把一張舊木椅倒放在桌上，俯身檢查鬆動的椅腳。桌燈是唯一的光源，鏡頭從門邊拍斜側面，看得到全身。"
-    }
-  ],
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman faces the viewer, complete from head to toe, with a chin-length black bob, a calm, slightly amused expression, her weight on one leg and both arms hanging loosely. She wears a straight burgundy dress with a plain round neckline, loose elbow-length sleeves, no waist seam, no buttons and no belt, its level hem at mid-calf. Under it is a fitted dove gray turtleneck, visible at the neck and on both forearms. Dark burgundy flat leather ankle boots. On the left side of the image, one flat, upright pale celadon green panel, about 18 cm wide, runs straight along the outer edge of the dress from hip to hem, with a squared top edge at hip level. From the shoulder on the right side of the image, the burgundy front slants diagonally down across the chest and stomach in exactly three soft folds, growing deeper until they reach the hip on the left side of the image. There the cloth rests on top of the celadon panel in one rounded, heavy slump that overlaps its top edge by about 5 cm. Below and beside the folds the burgundy skirt hangs smooth and straight, with one side slit from below the knee to the hem on the right side of the image.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her chin-length black bob covers the nape, her face is not visible, and both arms hang loosely. The straight burgundy dress has a plain round back neckline, loose elbow-length sleeves, no waist seam and no belt, and a level hem at mid-calf. The fitted dove gray turtleneck shows at the neck and on both forearms. The burgundy back is smooth and flat, with one center back seam, an invisible zipper closing from the neckline to the waist, and two slim vertical darts at the waist. On the right side of the image, the pale celadon green panel wraps around from the front as a flat strip about 8 cm wide along the outer edge, from hip to hem. The rounded burgundy slump ends at the side seam above this strip. No folds, no buttons and no pockets on the back. One side slit opens from below the knee to the hem on the left side of the image. Dark burgundy flat leather ankle boots."
+  "exercise": "在紙上橫畫一條水線，線上用鏽紅畫五棵高低不一的尖塔形樹，趁顏料未乾沿水線對摺壓印，打開後用清水筆橫掃倒影兩三下。再剪成長條，兩邊各貼一片摺好的紙褶，看平面與褶子哪一種寬度比例最好看。",
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A beautiful young East Asian woman walks toward the viewer, full body, low chignon, serene half-smile, in a dramatic hourglass silhouette. Her sculpted rust-red jacket has a high stand collar and a curved closure from the center neck to the underarm on the left side of the image, with three dark brown knot buttons. Pipa sleeves balloon below the elbow into enormous rounded curves, then pinch into narrow dark brown cuffs. The diagonal hem starts at the waist on the right side of the image and plunges to a sharp point at the knee on the left side of the image. Embroidered rust and pale gold bald cypress leaves crowd the shoulders, scattering down sleeves that fade to misty gray-blue. High-waisted ankle-length mamian skirt: wide dark brown waistband, flat gray-blue center panel embroidered with tall rust cypress trees above a knee-level waterline and their pale reflections, deep knife pleats on both sides fading from rust to gray-blue. Dark brown pointed ankle boots.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Low chignon, face not visible, the same dramatic hourglass silhouette. The rust-red jacket has a high stand collar and a smooth sculpted back with one center seam, no buttons and no opening. Embroidered rust and pale gold bald cypress leaves crowd the shoulders, scattering down the enormous rounded pipa sleeves, which fade to misty gray-blue and pinch into narrow dark brown cuffs. The diagonal hem starts at the waist on the left side of the image and plunges to a sharp point at the knee on the right side of the image. High-waisted ankle-length mamian skirt: wide dark brown waistband, flat gray-blue center back panel embroidered with tall rust cypress trees above a knee-level waterline and their pale reflections, deep knife pleats on both sides fading from rust to gray-blue, flaring into a bell. Dark brown pointed ankle boots."
 }
