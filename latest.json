@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "solarTerm": "冬至",
-  "poeticLine": "樹把一年的紅，慢慢還給水面",
-  "title": "紅過水面",
-  "keyword": "落羽松倒影",
-  "concept": "遠遠走來，先看見的是輪廓：高領、極細的腰，兩只袖子在手肘下鼓成飽滿的弧，百褶從腰間一路散開。上身是落羽松的鏽紅，往下慢慢淡成水的灰藍，一道斜長的衣襬垂到膝邊，每走一步就輕輕盪開。冬至的白天最短，日光斜斜貼著水面，台灣池邊的落羽松正紅到最深，細羽般的葉子一陣一陣落下，樹站在水裡，也站在自己的倒影上。這片景留在衣服裡：肩頭的羽葉繡得最密，順著袖子越落越疏；裙子正中一面平整的灰藍，是無風的池水，水線橫在膝上，線上的樹筆直，線下的樹微微晃開。馬面裙原有的平與褶，正好一半是靜水，一半是樹影。",
+  "poeticLine": "冬天很長，一天只紅一瓣",
+  "title": "留白數紅",
+  "keyword": "一線到膝",
+  "concept": "從冬至那天起，舊時的人在白紙上用墨線勾一枝素梅，九朵，每朵九瓣，一天用胭脂染紅一瓣。八十一瓣染完，寒天就過去了。動人的是那些還沒染的地方：冷日子有了數目，空白也成了盼頭。這身連身褲於是大片留白，邊緣只用一道細墨線勾出來。墨線從喉間起筆，淺淺彎過胸側，落到腰，再直直垂到膝邊，一筆把衣襟和褲衩連起來。胭脂藏在裡層，只在襟邊、衩口和褲口露出一點。腰到膝九顆小扣，今天是冬至起的第六天，六顆已紅，三顆還白著；一邊的肩也空著，像留給後面的日子。",
   "palette": [
     {
-      "name": "落羽鏽紅",
-      "hex": "#A4502F"
+      "name": "素紙冷白",
+      "hex": "#EEF1F2"
     },
     {
-      "name": "冬池灰藍",
-      "hex": "#A9BBC4"
+      "name": "松煙墨",
+      "hex": "#2B2A2D"
     },
     {
-      "name": "樹幹深褐",
-      "hex": "#4A332A"
+      "name": "胭脂紅",
+      "hex": "#B3304A"
     },
     {
-      "name": "斜陽淡金",
-      "hex": "#D9B27C"
+      "name": "淡墨灰",
+      "hex": "#A3A8AD"
     }
   ],
-  "silhouette": "兩件，由明代襖裙改良。上衣是鏽紅立領斜襟短襖，領高約 5 公分，胸與腰貼身；琵琶袖上臂合身，手肘以下鼓成大圓弧，再收進深褐窄袖口，袖色由鏽紅淡到灰藍，肩袖的羽葉用深鏽紅與淡金繡成。衣襬斜裁，服裝左側只到腰線，往服裝右側一路垂長，在膝邊收成尖角，前後相連。下身是高腰馬面裙，長及腳踝，深褐寬腰頭緊束腰線；前後正中各一面平整的灰藍裙門，兩側是深壓褶，腰臀服貼，往下散成鐘形，由鏽紅漸層到灰藍。",
+  "silhouette": "一件冷白色連身褲，上身合身，褲管寬直，腰間不剪接，以直向腰褶收腰。前身分內外兩層。外層是一整片白色大襟，蓋住服裝左肩與胸前，在喉間直接往上長成 5 公分高的貼頸立領，領和前片連裁，沒有領圍接縫；領的兩端繞過頸側，在後中接合。服裝右肩與右臂完全裸露，立領在這一側只是一道環頸的窄帶。大襟的邊從喉間起，以中長襟的淺弧避開胸部，彎到服裝右側腰。弧線外側露出胭脂紅的內層前片，它的上緣從喉下斜到服裝右腋下，就是單肩領的斜線。服裝左臂是一隻氣球袖，從肩頭圓圓鼓起，到手腕收進 3 公分窄袖口；右臂無袖。大襟的弧線到腰側不停，轉成一道直線，沿服裝右腿外側偏前 4 公分垂到膝，成為扣合衩：衩邊留疊門，等距九顆小盤扣，上面六顆胭脂紅，全部扣上；下面三顆白色，解開不扣，衩口微張，露出胭脂紅裡布。膝下縫合。兩隻褲管長到腳踝，褲口正前方各開一道 18 公分的衩，往兩邊分開，露出腳背和胭脂紅裡布。背後是一整片白，從後頸正中斜到服裝右腋下，露出右肩胛；後中一道直縫從領頂到臀，領高處以三副暗鉤開合，背後沒有盤扣，也沒有褲口衩。布料是霧面雙面羊毛，厚而挺，裡布是胭脂紅絲緞；領緣、單肩斜邊、大襟、衩邊、袖口和褲口都滾 0.3 公分松煙墨細邊，褶影是淡墨灰。配松煙墨色尖頭低跟鞋。",
   "construction": [
-    "斜襟從領口正中彎向服裝右側腋下，滾一道深褐細邊，以三枚深褐盤扣合起：領口一枚、鎖骨一枚、腋下一枚。",
-    "前後裙門都繡著成排的落羽松，水線橫在膝的高度；線上是鏽紅直立的樹，線下是同一排樹的倒影，針腳變疏，顏色變淡。",
-    "兩側壓褶在腰臀處收得又薄又平，過了臀線才打開；褶的內側是深褐色，走動時一明一暗，像樹幹基部的稜。"
+    "西式：立領與外層前片連裁，肩頸轉角剪牙口、貼襯定型，領帶兩端在後中接合。單肩斜邊前後對齊到服裝右腋下，黏牽條防止拉長。氣球袖的袖山與袖口都放量抽褶，內裡比外層短 4 公分，把圓弧撐住。褲口前中的拼縫，下段 18 公分不縫。",
+    "中式：大襟加長到腰，襟邊畫成一道淺弧，從喉間避開胸高點，到服裝右側腰以暗釦合上。扣合衩從腰到膝，前片疊過後片 3 公分，每隔 6 公分落一顆盤扣，共九顆。",
+    "組合：單肩和大襟搶同一個前胸，所以分成兩層，紅色內層負責單肩斜線，白色外層負責領和襟。大襟的弧線在腰側接上褲子的衩線，滾邊用同一條斜布條，不剪斷。後領暗鉤、襟邊和上段盤扣都打開，就能從腰臀穿進去。"
   ],
-  "exercise": "在紙上橫畫一條水線，線上用鏽紅畫五棵高低不一的尖塔形樹，趁顏料未乾沿水線對摺壓印，打開後用清水筆橫掃倒影兩三下。再剪成長條，兩邊各貼一片摺好的紙褶，看平面與褶子哪一種寬度比例最好看。",
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A beautiful young East Asian woman walks toward the viewer, full body, low chignon, serene half-smile, in a dramatic hourglass silhouette. Her rust-red jacket has a high stand collar and a curved closure from the center neck to the underarm on the left side of the image, with three dark brown knot buttons. The sleeves balloon below the elbow into enormous curves, then pinch into narrow dark brown cuffs. The diagonal hem starts at the waist on the right side of the image and plunges to a sharp point at the knee on the left side of the image. Embroidered rust and pale gold bald cypress leaves crowd the shoulders, scattering down sleeves that fade to gray-blue. High-waisted ankle-length skirt: wide dark brown waistband, flat gray-blue center panel embroidered with rust cypress trees above a knee-level waterline and their pale reflections, deep side knife pleats fading from rust to gray-blue. Dark brown pointed ankle boots.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Low chignon, face not visible, the same dramatic hourglass silhouette. The rust-red jacket has a high stand collar and a smooth sculpted back with one center seam, no buttons and no opening. Embroidered rust and pale gold bald cypress leaves crowd the shoulders, scattering down the enormous rounded sleeves, which fade to gray-blue and pinch into narrow dark brown cuffs. The diagonal hem starts at the waist on the left side of the image and plunges to a sharp point at the knee on the right side of the image. High-waisted ankle-length skirt: wide dark brown waistband, flat gray-blue center back panel embroidered with rust cypress trees above a knee-level waterline and their pale reflections, deep side knife pleats fading from rust to gray-blue, flaring into a bell. Dark brown pointed ankle boots."
+  "exercise": "用白紙剪一個 20 公分高的前身連褲片，在頸部直接多留一截當立領。用墨筆從喉間一筆畫到腰側，再直落到膝，不提筆。沿線剪開，背後襯一張紅紙，試三種弧度，看哪一種露出的紅最少卻最醒目。最後在直線上點九個扣位，塗紅六個。",
+  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman stands in a relaxed natural pose, full body visible from the top of her head to her shoes, calm face, clear gaze straight ahead, black hair in a smooth low bun, arms held slightly away from her body. She wears a cool-white jumpsuit in thick matte double-faced wool, fitted bodice with integrated collar, wide straight trousers, no waist seam, every edge outlined in very fine ink-black piping, folds shaded in pale ink gray. The large white front panel covers the shoulder on the right side of the image and grows upward, without a neck seam, into a close stand collar that circles the whole neck. One-shoulder neckline: the shoulder and arm on the left side of the image are completely bare below the collar band. The edge of the white panel is an opening that runs in a long shallow curve from the throat past the bust to the side waist on the left side of the image. Outside this curve a slim crescent of rouge-red under-bodice shows, its top edge slanting from the throat down to the underarm on the left side of the image. A single full white balloon sleeve on the right side of the image, rounded from shoulder to wrist, gathered into a narrow cuff. At the waist the black-piped curve continues without a break as a straight vertical line down the outer thigh on the left side of the image to the knee: a side slit closed by a column of nine small knotted fasteners, evenly spaced, the upper six rouge red and fastened, the lower three white and unfastened, where the slit parts slightly to show rouge-red satin lining. Below the knee the leg is sewn closed. Ankle-length split-hem trousers: one short slit at the center front of each hem falls open, showing the bare instep and a glimpse of rouge-red lining. Ink-black pointed low-heeled shoes.",
+  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her head faces away, face not visible, black hair in a smooth low bun above the collar, full body visible from the top of her head to her shoes, relaxed natural stance, arms held slightly away from her body. The cool-white jumpsuit in thick matte double-faced wool has a fitted back, wide straight trousers and no waist seam, every edge outlined in very fine ink-black piping, folds shaded in pale ink gray. The close white stand collar circles the whole neck and joins at the center back with tiny hidden hooks; one straight center seam runs down from it to the seat. One-shoulder back: the white back panel covers the shoulder on the left side of the image, and its upper edge slants from the center back of the neck down to the underarm on the right side of the image, leaving that shoulder blade, shoulder and arm bare. A single full white balloon sleeve on the left side of the image, rounded from shoulder to wrist, gathered into a narrow cuff. The back is plain white: no curved front opening, no red under-bodice, no knotted fasteners. The side slit sits toward the front of the leg on the right side of the image, so only a thin sliver of rouge-red lining peeks out at its outer edge just above the knee. Ankle-length trousers with plain unbroken back hems, no slits at the back. Ink-black pointed low-heeled shoes."
 }
