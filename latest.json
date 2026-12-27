@@ -1,35 +1,22 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "solarTerm": "冬至",
-  "poeticLine": "冬天很長，一天只紅一瓣",
-  "title": "留白數紅",
-  "keyword": "一線到膝",
-  "concept": "從冬至那天起，舊時的人在白紙上用墨線勾一枝素梅，九朵，每朵九瓣，一天用胭脂染紅一瓣。八十一瓣染完，寒天就過去了。動人的是那些還沒染的地方：冷日子有了數目，空白也成了盼頭。這身連身褲於是大片留白，邊緣只用一道細墨線勾出來。墨線從喉間起筆，淺淺彎過胸側，落到腰，再直直垂到膝邊，一筆把衣襟和褲衩連起來。胭脂藏在裡層，只在襟邊、衩口和褲口露出一點。腰到膝九顆小扣，今天是冬至起的第六天，六顆已紅，三顆還白著；一邊的肩也空著，像留給後面的日子。",
+  "poeticLine": "正面是正午，背後是整個下午",
+  "title": "影在身後",
+  "keyword": "一線成披",
+  "concept": "冬至前後，連正午的太陽也是斜的。光從低處照過來，人的正面亮得發暖，影子卻從腳邊拖得很遠，比人還長。動人的是這兩件事同時發生：最短的白天，給了每個人最長的影子。這身連衣裙把光和影分在身體的前後。正面是冬陽的黃，胸前一道筆直的橫線，像光落在牆上的邊；橫線以上的那片布越過肩頭，就成了披風領。披風一過肩線便轉成影子的灰藍，在背後斜斜拉長，從一邊的肩下一直拖到另一邊的胯側。披風底下的短袖也是灰藍，像被遮住的地方。圓鼓的裙子在前面裂開一道口，裡頭藏著同一片影子。",
   "palette": [
-    {
-      "name": "素紙冷白",
-      "hex": "#EEF1F2"
-    },
-    {
-      "name": "松煙墨",
-      "hex": "#2B2A2D"
-    },
-    {
-      "name": "胭脂紅",
-      "hex": "#B3304A"
-    },
-    {
-      "name": "淡墨灰",
-      "hex": "#A3A8AD"
-    }
+    {"name": "冬陽黃", "hex": "#E6B93F"},
+    {"name": "長影灰藍", "hex": "#4A5B78"},
+    {"name": "斜光淺金", "hex": "#F3DC93"},
+    {"name": "影心深藍", "hex": "#2C3850"}
   ],
-  "silhouette": "一件冷白色連身褲，上身合身，褲管寬直，腰間不剪接，以直向腰褶收腰。前身分內外兩層。外層是一整片白色大襟，蓋住服裝左肩與胸前，在喉間直接往上長成 5 公分高的貼頸立領，領和前片連裁，沒有領圍接縫；領的兩端繞過頸側，在後中接合。服裝右肩與右臂完全裸露，立領在這一側只是一道環頸的窄帶。大襟的邊從喉間起，以中長襟的淺弧避開胸部，彎到服裝右側腰。弧線外側露出胭脂紅的內層前片，它的上緣從喉下斜到服裝右腋下，就是單肩領的斜線。服裝左臂是一隻氣球袖，從肩頭圓圓鼓起，到手腕收進 3 公分窄袖口；右臂無袖。大襟的弧線到腰側不停，轉成一道直線，沿服裝右腿外側偏前 4 公分垂到膝，成為扣合衩：衩邊留疊門，等距九顆小盤扣，上面六顆胭脂紅，全部扣上；下面三顆白色，解開不扣，衩口微張，露出胭脂紅裡布。膝下縫合。兩隻褲管長到腳踝，褲口正前方各開一道 18 公分的衩，往兩邊分開，露出腳背和胭脂紅裡布。背後是一整片白，從後頸正中斜到服裝右腋下，露出右肩胛；後中一道直縫從領頂到臀，領高處以三副暗鉤開合，背後沒有盤扣，也沒有褲口衩。布料是霧面雙面羊毛，厚而挺，裡布是胭脂紅絲緞；領緣、單肩斜邊、大襟、衩邊、袖口和褲口都滾 0.3 公分松煙墨細邊，褶影是淡墨灰。配松煙墨色尖頭低跟鞋。",
+  "silhouette": "一件冬陽黃的沙漏型連衣裙，長度到膝下，最重要的設計是胸前一道橫線：橫線以上的前片往兩側越過肩頭，直接長成披風領。領口是貼著頸根的小圓領，沒有立領，邊緣滾一道灰藍細邊。橫線在腋下的高度，從一側袖籠筆直橫到另一側袖籠，等距扣著七顆灰藍色小盤扣，這是一字襟；過了袖籠，披風的下緣就放開，以同樣的高度蓋住上臂上段。披風底下露出一截灰藍色短直袖，平整地停在上臂中段。橫線以下的上身緊貼身體，直向公主線從胸部收到極細的腰，再順著墊起的胯部張開，接上泡泡裙。裙身圓鼓，下襬在膝下往內收，看不到裙邊。服裝左側大腿前方從裙襬往上開一道 25 公分的衩，衩的兩邊也往內捲成圓邊，像果皮裂開，露出裡面一片平直的灰藍緞面襯裙，襯裙和裙襬齊長，遮住腿。背後，披風在肩線由黃轉為灰藍，下緣是一條長斜線，從服裝左肩下方斜到服裝右側胯邊，收成一個尖角，只在頸根和肩線固定，其餘懸空。斜線底下露出黃色後身的公主線、細腰和完整的圓裙，背後沒有盤扣，也沒有衩。衣身和披風是霧面羊毛混絲，厚實挺括；衩裡的襯裙是微亮的絲緞。配影心深藍色尖頭低跟鞋。",
   "construction": [
-    "西式：立領與外層前片連裁，肩頸轉角剪牙口、貼襯定型，領帶兩端在後中接合。單肩斜邊前後對齊到服裝右腋下，黏牽條防止拉長。氣球袖的袖山與袖口都放量抽褶，內裡比外層短 4 公分，把圓弧撐住。褲口前中的拼縫，下段 18 公分不縫。",
-    "中式：大襟加長到腰，襟邊畫成一道淺弧，從喉間避開胸高點，到服裝右側腰以暗釦合上。扣合衩從腰到膝，前片疊過後片 3 公分，每隔 6 公分落一顆盤扣，共九顆。",
-    "組合：單肩和大襟搶同一個前胸，所以分成兩層，紅色內層負責單肩斜線，白色外層負責領和襟。大襟的弧線在腰側接上褲子的衩線，滾邊用同一條斜布條，不剪斷。後領暗鉤、襟邊和上段盤扣都打開，就能從腰臀穿進去。"
+    "西式：上身前後共八片公主線，腰部收到合身再留 2 公分鬆份，胯部加 1.5 公分薄墊。泡泡裙外層比裡布長 14 公分，下襬抽細褶翻入，接在短裡布上。短直袖一片裁，袖長 22 公分。披風由前片和左右後片拼成，肩線收弧貼合，下緣放開，後片斜邊從 20 公分長到 62 公分。",
+    "中式：一字襟的前片上緣獨立成一片，橫線處上下重疊 3 公分，以七顆盤扣扣住。露裡衩開在服裝左前，衩邊加寬貼邊，內襯薄棉後往裡捲；裡面另加一片灰藍襯裙，只固定在腰線。",
+    "組合：一字襟和披風領搶同一段肩胸，所以合成一片布：胸前扣住的是襟，過了袖籠放開的是領。袖子裝在底層衣身上，不和披風相縫，手能抬起。服裝右肩的黃藍交界藏暗釦，左側縫藏拉鍊到胯；解開盤扣、暗釦和拉鍊，就能從上方套入。"
   ],
-  "exercise": "用白紙剪一個 20 公分高的前身連褲片，在頸部直接多留一截當立領。用墨筆從喉間一筆畫到腰側，再直落到膝，不提筆。沿線剪開，背後襯一張紅紙，試三種弧度，看哪一種露出的紅最少卻最醒目。最後在直線上點九個扣位，塗紅六個。",
-  "imagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, front view. A young East Asian woman stands in a relaxed natural pose, full body visible from the top of her head to her shoes, calm face, clear gaze straight ahead, black hair in a smooth low bun, arms held slightly away from her body. She wears a cool-white jumpsuit in thick matte double-faced wool, fitted bodice with integrated collar, wide straight trousers, no waist seam, every edge outlined in very fine ink-black piping, folds shaded in pale ink gray. The large white front panel covers the shoulder on the right side of the image and grows upward, without a neck seam, into a close stand collar that circles the whole neck. One-shoulder neckline: the shoulder and arm on the left side of the image are completely bare below the collar band. The edge of the white panel is an opening that runs in a long shallow curve from the throat past the bust to the side waist on the left side of the image. Outside this curve a slim crescent of rouge-red under-bodice shows, its top edge slanting from the throat down to the underarm on the left side of the image. A single full white balloon sleeve on the right side of the image, rounded from shoulder to wrist, gathered into a narrow cuff. At the waist the black-piped curve continues without a break as a straight vertical line down the outer thigh on the left side of the image to the knee: a side slit closed by a column of nine small knotted fasteners, evenly spaced, the upper six rouge red and fastened, the lower three white and unfastened, where the slit parts slightly to show rouge-red satin lining. Below the knee the leg is sewn closed. Ankle-length split-hem trousers: one short slit at the center front of each hem falls open, showing the bare instep and a glimpse of rouge-red lining. Ink-black pointed low-heeled shoes.",
-  "backImagePrompt": "A hand-drawn watercolor fashion illustration in soft translucent washes on warm off-white paper, back view, seen from directly behind, the same woman in the same garment as the front design. Her head faces away, face not visible, black hair in a smooth low bun above the collar, full body visible from the top of her head to her shoes, relaxed natural stance, arms held slightly away from her body. The cool-white jumpsuit in thick matte double-faced wool has a fitted back, wide straight trousers and no waist seam, every edge outlined in very fine ink-black piping, folds shaded in pale ink gray. The close white stand collar circles the whole neck and joins at the center back with tiny hidden hooks; one straight center seam runs down from it to the seat. One-shoulder back: the white back panel covers the shoulder on the left side of the image, and its upper edge slants from the center back of the neck down to the underarm on the right side of the image, leaving that shoulder blade, shoulder and arm bare. A single full white balloon sleeve on the left side of the image, rounded from shoulder to wrist, gathered into a narrow cuff. The back is plain white: no curved front opening, no red under-bodice, no knotted fasteners. The side slit sits toward the front of the leg on the right side of the image, so only a thin sliver of rouge-red lining peeks out at its outer edge just above the knee. Ankle-length trousers with plain unbroken back hems, no slits at the back. Ink-black pointed low-heeled shoes."
+  "exercise": "用黃、藍兩張紙做一片小披風。黃紙剪前片，下緣裁成水平直線；藍紙剪後片，下緣裁成斜線，在肩線黏合。披到小人台或紙捲上，正面以七個點標出扣位。把斜線改三種角度，各拍一張背面，選出最像冬天正午影子的那一條。",
+  "combinedPrompt": "手繪水彩時裝插畫，柔和透明的淡彩，畫在乾淨明亮的淺米白色紙上。一位東方女性，明朗大方、神態落落大方，黑色長直髮，額前是齊平的瀏海，髮絲直順有光澤，梳理整齊，露出領口和肩線；站姿自然，雙臂微微離開身體垂下。她穿一件冬陽黃色的沙漏型連衣裙，最重要的設計是一片越過肩頭的披風領：正面是黃色，過了肩線轉成灰藍色，前短後長。領口是貼著頸根的小圓領，滾灰藍細邊，沒有立起的領子。披風底下露出一截灰藍色短直袖，平整地停在上臂中段，前臂裸露。上身緊貼，直向的弧形接縫從胸部收到極細的腰，再順著飽滿的胯部張開，接上圓鼓的泡泡裙，裙襬在膝下往內收成圓球狀。衣身和披風是霧面、厚實挺括的羊毛混絲，亮處透出淺金色。腳上是深藍色尖頭低跟鞋。左半邊是正面：臉朝前，笑容明亮，視線直視前方，長髮放在肩後。胸前在腋下的高度有一道筆直的水平橫線，從一側袖籠橫到另一側袖籠，黃色披風的前緣就沿著這道線扣在上身，線上等距排著七顆灰藍色的小布結扣；過了袖籠，披風邊緣以同樣的高度放開，鬆鬆蓋住兩邊上臂的上段。靠中線那一側的大腿前方，裙襬往上裂開一道短開口，約裙長的三分之一，開口兩邊往內捲成柔軟的圓邊，露出裡面平直的灰藍色緞面襯裙，襯裙和裙襬齊長，遮住腿。右半邊是背面：從正後方看，看不到臉，同樣的黑色長直髮撥到靠中線那一側的肩前，露出後頸和背部。灰藍色披風從頸根平順地披下，下緣是一條乾淨的長斜線，從靠中線那一側的肩下方，斜斜拉到遠離中線那一側的胯邊，收成一個尖角，像一道拉長的影子，懸空垂在黃色衣身上，投下淡淡的陰影。斜線底下看得到黃色後身的弧形接縫、極細的腰和完整的圓鼓裙身。背面沒有水平橫線，沒有布結扣，裙子沒有開口，也看不到襯裙。"
 }
